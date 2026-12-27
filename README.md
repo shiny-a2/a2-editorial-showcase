@@ -1,0 +1,18 @@
+# A2 Editorial
+A small macOS application for preparing bilingual technical publications.
+
+## Design problem
+A technical note in two languages needs readable right-to-left typography, consistent source references and an accurate record of what has been booked. A finished graphic alone says nothing about whether a publisher accepted the post.
+
+## Engineering decisions
+- Python validates language coverage, repeated openings, graphic labels and calendar slots before rendering.
+- AppKit measures each line and lays out Persian and English independently on a portrait canvas. Oversized labels fail a build so they can be rewritten.
+- A local proof sheet groups each bilingual note with its source and publication state. A booking requires a separate confirmation step.
+- A local lock serializes updates. A fingerprint protects the approved copy during reconciliation.
+
+## Scope
+The application prepares editorial assets and records confirmations. Publication happens through a separate scheduling service. The source code, unpublished material and operational records remain private.
+
+## Release notes
+### v1.0.0
+Added paired daily slots, bilingual image rendering and a calendar preview. The initial test suite checks language and timing, rejects duplicate or malformed content and verifies transitions from reserved to scheduled to published.
