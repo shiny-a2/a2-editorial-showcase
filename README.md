@@ -16,3 +16,6 @@ The application prepares editorial assets and records confirmations. Publication
 ## Release notes
 ### v1.0.0
 Added paired daily slots, bilingual image rendering and a calendar preview. The initial test suite checks language and timing, rejects duplicate or malformed content and verifies transitions from reserved to scheduled to published.
+
+### v1.1.0
+Added feature covers with bilingual headlines, accessible descriptions and photographic or illustrated source material. The layout keeps typography separate from the photograph, preserving legibility when the image is viewed at phone size. A preflight check links the selected asset to the right calendar entry.
