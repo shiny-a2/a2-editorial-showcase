@@ -19,3 +19,6 @@ Added paired daily slots, bilingual image rendering and a calendar preview. The 
 
 ### v1.1.0
 Added feature covers with bilingual headlines, accessible descriptions and photographic or illustrated source material. The layout keeps typography separate from the photograph, preserving legibility when the image is viewed at phone size. A preflight check links the selected asset to the right calendar entry.
+
+### v1.1.1
+Writers can now phrase the English and Persian versions independently. A technical walkthrough can end with the result of a test, while an interview can close with a question. Validation catches empty paragraphs in either version. Regression tests cover mixed endings, missing language coverage and repeated content.
